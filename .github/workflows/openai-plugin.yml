@@ -20,7 +20,7 @@ jobs:
     if: github.repository == 'AceDataCloud/AceMusicMCP' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - id: package
         uses: ./openai/ci
       - name: Publish the verified ZIP to this repository
